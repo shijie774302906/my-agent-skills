@@ -48,6 +48,11 @@ reader comprehension over mechanical word reduction or template mimicry.
 
 Read the matching reference file before drafting or revising a section:
 
+- **Full Chinese Writing Style Guide (Primary Authoritative Reference)** (complete Chinese rules
+  on reader cognitive load, paragraph/sentence craft, isolated simulated undergraduate reader
+  review, Chinese-to-English result translation, review/diff/adoption gates, and figure/evidence
+  principles):
+  [references/writing-style-zh.md](./references/writing-style-zh.md)
 - **Introduction** (6-paragraph flow, primary/secondary literature convergence, anti-spoiler stance,
   `(1)`–`(3)` research questions, non-outline closing):
   [references/introduction-playbook.md](./references/introduction-playbook.md)

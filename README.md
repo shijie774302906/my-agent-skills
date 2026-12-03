@@ -6,7 +6,7 @@ Personal cross-machine Agent Skills repository compatible with **Antigravity**, 
 
 | Skill | Purpose |
 |---|---|
-| `geotech-paper-writing` | Geotechnical & engineering journal manuscript writing, revision, translation, strict three-line portrait LaTeX tables, verified author-year references (0 dead citations), and pre-submission QA (`scripts/audit_manuscript.py`). |
+| `geotech-paper-writing` | Geotechnical & engineering journal manuscript writing, revision, translation, full Chinese writing-style guide (`references/writing-style-zh.md`), strict three-line portrait LaTeX tables, verified author-year references (0 dead citations), and pre-submission QA (`scripts/audit_manuscript.py`). |
 
 ## Setup on Another Computer
 
