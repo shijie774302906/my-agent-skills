@@ -10,35 +10,30 @@ Personal cross-machine Agent Skills repository compatible with **Antigravity**, 
 
 ## Setup on Another Computer
 
-### Windows (PowerShell)
-
-```powershell
-git clone https://github.com/shijie774302906/my-agent-skills.git
-cd my-agent-skills
-
-# Install to Antigravity (~/.gemini/config/skills), shared (~/.agents/skills), and Codex (~/.codex/skills)
-.\install.ps1
-
-# Or install to all supported tools (including Claude Code ~/.claude/skills)
-.\install.ps1 -Target all
-```
-
-### macOS / Linux
+### Quickest Cross-Platform Method (Windows / macOS / Linux)
 
 ```bash
 git clone https://github.com/shijie774302906/my-agent-skills.git
 cd my-agent-skills
-chmod +x install.sh
-./install.sh          # antigravity + agents + codex
-# or: ./install.sh all
+
+# Install to Antigravity (~/.gemini/config/skills), shared (~/.agents/skills), and Codex (~/.codex/skills)
+python install.py
+
+# Or install to all supported tools (including Claude Code ~/.claude/skills)
+python install.py --target all
 ```
+
+### Alternative Shell Installers
+
+- **Windows PowerShell**: `powershell -ExecutionPolicy Bypass -File .\install.ps1 -Target all`
+- **macOS / Linux**: `chmod +x install.sh && ./install.sh all`
 
 ### Updating Later
 
-```powershell
+```bash
 cd my-agent-skills
 git pull
-.\install.ps1
+python install.py --target all
 ```
 
 ## Standalone Audit Script Usage
